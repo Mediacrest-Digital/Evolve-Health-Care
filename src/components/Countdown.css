@@ -1,0 +1,75 @@
+/* Countdown Styles */
+.countdown {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin: 3rem 0;
+}
+
+.time-unit {
+  background: #103c3c;
+  color: white;
+  padding: 2rem 1.5rem;
+  border-radius: 15px;
+  min-width: 130px;
+  box-shadow: 0 8px 25px rgba(16, 60, 60, 0.3);
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  border: 1px solid rgba(125, 211, 252, 0.2);
+}
+
+.time-unit:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(16, 60, 60, 0.4);
+}
+
+.time-unit::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: #7dd3fc;
+}
+
+.time-number {
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  font-weight: 700;
+  display: block;
+  margin-bottom: 0.5rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.time-label {
+  font-size: clamp(0.9rem, 2vw, 1.1rem);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  opacity: 0.9;
+  font-weight: 600;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .countdown {
+    gap: 1rem;
+  }
+
+  .time-unit {
+    min-width: 100px;
+    padding: 1.5rem 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .countdown {
+    gap: 0.8rem;
+  }
+
+  .time-unit {
+    min-width: 85px;
+    padding: 1.2rem 0.8rem;
+  }
+}
