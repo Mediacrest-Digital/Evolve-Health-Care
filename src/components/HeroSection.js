@@ -1,5 +1,4 @@
-import React, { useState } from "react";
-import FeatureCards from "./FeatureCards";
+import React from "react";
 import Newsletter from "./Newsletter";
 import HeroImages from "./HeroImages";
 import TestimonialSection from "./TestimonialSection";
@@ -49,7 +48,6 @@ const HeroSection = () => {
               including:
             </p>
           </div>
-          <FeatureCards />
         </div>
       </section>
 
